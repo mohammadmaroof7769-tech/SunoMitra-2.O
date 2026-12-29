@@ -24,14 +24,11 @@ jobs:
           distribution: 'temurin'
           java-version: '21'
 
-      - name: Install dependencies and build web assets
+      - name: Prepare webDir and Capacitor Android project
         run: |
-          npm install
-          npm run build
-
-      - name: Add Capacitor Android project
-        run: |
-          npm install --no-save @capacitor/core @capacitor/cli @capacitor/android
+          mkdir -p dist
+          echo "<!doctype html><html><body>Loading SunoMitra...</body></html>" > dist/index.html
+          npm install --no-save --legacy-peer-deps @capacitor/core @capacitor/cli @capacitor/android
           npx cap add android
 
       - name: Add Microphone permissions to AndroidManifest.xml
