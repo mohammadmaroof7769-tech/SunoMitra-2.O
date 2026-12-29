@@ -1,0 +1,6 @@
+{
+  "name": "SunoMitra",
+  "description": "AI voice presentation mentor that listens without interrupting, evaluates grammar, fluency, vocabulary, and confidence, speaks natural Indian English feedback, and generates downloadable PDF reports.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
