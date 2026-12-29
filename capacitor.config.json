@@ -1,0 +1,15 @@
+{
+  "appId": "com.sunomitra.app",
+  "appName": "SunoMitra",
+  "webDir": "dist",
+  "server": {
+    "url": "https://sunomitra.ai.studio",
+    "cleartext": false,
+    "allowNavigation": [
+      "sunomitra.ai.studio",
+      "*.ai.studio",
+      "accounts.google.com",
+      "*.google.com"
+    ]
+  }
+}
